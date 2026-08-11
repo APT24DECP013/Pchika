@@ -1,0 +1,27 @@
+import java.util.Scanner; 
+public class Dowhile { 
+public static void main(String[] args) { 
+int choice; 
+Scanner sc = new Scanner(System.in); 
+do { 
+int i = 1; 
+int sum = 0; 
+System.out.println("Numbers from 1 to 
+5:"); 
+do { 
+System.out.println(i); 
+sum = sum + i; 
+i++; 
+} while (i <= 5); 
+System.out.println("Sum of numbers: " + 
+sum); 
+System.out.println("-----------------------"); m
+m//Syste    m.out.print("Enter 1 to repeat, any 
+other number to exit: "); 
+choice = sc.nextInt(); 
+} while (choice == 1); 
+System.out.println("Program terminated."); 
+sc.close(); 
+} 
+} 
+ 
